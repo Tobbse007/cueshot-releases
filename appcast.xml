@@ -3,20 +3,32 @@
     <channel>
         <title>Cueshot</title>
         <item>
-            <title>1.4.1</title>
-            <pubDate>Fri, 16 Oct 2026 19:16:09 +0200</pubDate>
+            <title>1.5.0</title>
+            <pubDate>Mon, 14 Dec 2026 17:19:13 +0100</pubDate>
             <link>https://github.com/Tobbse007/cueshot-releases/releases</link>
-            <sparkle:version>704</sparkle:version>
-            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+            <sparkle:version>826</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2 style="margin-top:0">What's new in 1.4.1</h2>
+            <description><![CDATA[<h2 style="margin-top:0">What's new in 1.5.0</h2>
 <ul>
-<li>Screenshots and recordings work over full-screen apps again. With the Cueshot window open, the area you drag could fail over Safari or another app in full screen and say “The selection can&#x27;t take input”; now it sits on top as it should.</li>
-<li>See every plan right in the app. “All plans” in setup and “See all plans” in Settings open the checkout in Cueshot, where you compare Pro and Pro+, pick one and pay — no website, no dead link.</li>
-<li>Your agent sees a single screenshot sharper. One screenshot, or one frame of a recording, now goes out at 2000 pixels instead of 1568, so small text stays readable; recordings with several frames cost the same as before.</li>
+<li>Recordings now write down what your Mac plays. If a video, a demo or a call is playing while you record, your agent reads it as its own track, &quot;Computer audio&quot;, next to what you said, so it understands the whole recording and not only your voice. It stays on your Mac and uses no Pro minutes. It also records other people&#x27;s voices, for example in a call, so ask them first — the first time you record, the notch reminds you once, with &quot;Got it&quot;. If your microphone picks up your speakers, your sentence stays and is marked as maybe the computer&#x27;s audio.</li>
+<li>A new dark notch for dictation, recording and screenshots. It is black with a fine light edge and a soft colored rim that says what is going on: blue while it listens, amber while it works, green when it is done. Dictation, the recording bar and the bar after a screenshot all live there now. The recording bar that used to sit at the bottom of the screen is gone: Stop, Pause, the microphone button, Annotate (with the number of marks) and Discard are in the notch, and discarding asks &quot;Discard this recording?&quot; right there — Keep with esc, or Discard; ↵ no longer discards. Dictation shows a small dot and a word on the left and your voice as a wave on the right. The area you drag for a screenshot, its toolbar and the &quot;Saved&quot; note after it use the same look, and the photo now flies into the notch and is swallowed by it.</li>
+<li>Send in one click to the friend you sent to last. After a screenshot or recording the notch says &quot;Send to Tim&quot; and sends it straight to Tim; &quot;Send…&quot; next to it lets you pick someone else. If Tim is no longer connected, or you are not on Pro, it asks who to send to instead. When the notch is too narrow for everything, the buttons move closer together instead of dropping one: &quot;Copy&quot; and &quot;Copy for agent&quot; become one &quot;Copy&quot; button with a small arrow (click the word to copy as before, the arrow offers both), and for a long name &quot;Send…&quot; becomes a paper-plane icon.</li>
+<li>Recording the computer&#x27;s sound is now always visible. While a recording takes in what your Mac plays, a small speaker sits next to the microphone in the notch, so you never record other people&#x27;s voices without seeing it. After a dictation the notch says &quot;Inserted&quot; when the text arrived.</li>
+<li>Something a friend sends you shows up as a notification. macOS tells you &quot;Tim sent you a video&quot; even when the notch is busy, and it stays in the Notification Center until you have looked. Cueshot asks for permission the first time something arrives, and nothing changes if you say no. The menu starts with a line like &quot;2 new from Tim and Anna&quot;. When you send, the row in &quot;Shared by me&quot; says &quot;Delivered to Tim · 14:03&quot; once it has arrived. Cueshot&#x27;s server no longer sends an email about a send.</li>
+<li>&quot;Offline after the first download&quot; now means after your friend&#x27;s Mac really has it. Before, a dropped connection or a Mac that went to sleep during the download could lose the send for good; now the same Mac can try again for 30 minutes, and nobody else can open it.</li>
+<li>A recording is no longer lost when macOS stops it. If the screen recording ends by itself — a monitor unplugged, the Mac going to sleep — what was recorded so far is saved, and the notch says &quot;Recording stopped by the system — what was recorded so far is saved.&quot; Switching headphones in the middle of a recording no longer leaves the rest of it without words: if words are missing, Cueshot transcribes the sound file afterwards.</li>
+<li>Your agent can study an animation. New in Cueshot&#x27;s MCP server: &quot;get_capture_motion&quot; gives your agent the frames of a short stretch of a recording with their times and a curve of how fast things move, so it can rebuild a transition. And when your agent can&#x27;t reach Cueshot, it now hears why — the app is not running, not reachable, it failed, or it did not answer in time — instead of always &quot;not running&quot;. Restart your agent once after the update so it loads the new tools.</li>
+<li>Inviting friends is now just your link. Copy it or press Share… to send it through Messages, WhatsApp, Mail or AirDrop — you send it yourself, Cueshot never contacts anyone. For every friend who subscribes to Pro you still get a month of Pro, up to twelve.</li>
+<li>Sending to friends is lighter. Screenshots are packed losslessly — about a quarter smaller and identical on arrival — and several files you send at once arrive as one package.</li>
+<li>Sending is part of Pro, and Cueshot now says so where you need it: on Free, Send shows &quot;Sending needs Pro&quot; with a way to the plans. Receiving stays free.</li>
+<li>Dictation no longer hangs for minutes. If on-device recognition ever gets stuck, Cueshot gives up after about 15 seconds instead of minutes and tries once more with a freshly loaded model.</li>
+<li>Pro dictation stays with Cueshot&#x27;s server after a single hiccup. One slow or failed answer from the server now only affects that one piece of your dictation; the next piece goes to the server again. Before, it moved the rest of the dictation to your Mac and the notch could wrongly say your minutes were used up. Only a really empty allowance does that now.</li>
+<li>Something a friend sent you no longer disappears if your Mac was offline. Cueshot tries again at the next check. If a send can&#x27;t be opened for another reason, it now tells you in the inbox instead of dropping it quietly.</li>
+<li>Marking while you record no longer clicks through to the window underneath. After you set a mark, the screen keeps catching your mouse for a moment, so a quick second drag can&#x27;t select text in another app or overwrite your clipboard; a drag that is too short now says &quot;Too small&quot; instead of doing nothing.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Tobbse007/cueshot-releases/releases/download/v1.4.1/Cueshot.dmg" length="21915784" type="application/octet-stream" sparkle:edSignature="k89fCSX+3zQOSuOcCwYcLeNXUwu41mJZXWanEYwwQDMJ72UBiXNSZcqR4KdTOz0B5xzDia0JeQ0FaJYmwkdNCA=="/>
+            <enclosure url="https://github.com/Tobbse007/cueshot-releases/releases/download/v1.5.0/Cueshot.dmg" length="22046046" type="application/octet-stream" sparkle:edSignature="ml1LJZ5A1ha/neWNBQBqpshWB9p3LAiOGKM870w/eWviehfBYBloAEm+3tr85PkdKTzdogxnCBvLbJXR2dh5Bg=="/>
         </item>
     </channel>
 </rss>
